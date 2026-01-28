@@ -18,6 +18,8 @@ coverage.out
 # Dependency directories
 vendor/
 
+# Coupon files (too large for GitHub)
+coupans/
 
 # IDE and editor directories
 .vscode/
